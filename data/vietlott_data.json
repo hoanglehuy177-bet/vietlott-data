@@ -26870,5 +26870,24 @@
     "winners": 0,
     "winners_g3": 22253,
     "source": "minhchinh.com"
+  },
+  {
+    "date": "2026-12-03",
+    "vietlott_type": "power_655",
+    "main_numbers": [
+      "02",
+      "08",
+      "09",
+      "11",
+      "28",
+      "37"
+    ],
+    "jackpot_value": 60207450600,
+    "winners": 0,
+    "winners_g3": 26009,
+    "source": "minhchinh.com",
+    "bonus_number": "19",
+    "jackpot2_value": 3931841400,
+    "winners_jp2": 1
   }
 ]
