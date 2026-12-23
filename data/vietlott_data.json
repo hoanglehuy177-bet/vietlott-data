@@ -27169,5 +27169,21 @@
     "bonus_number": "34",
     "jackpot2_value": 5681839350,
     "winners_jp2": 0
+  },
+  {
+    "date": "2026-12-23",
+    "vietlott_type": "mega_645",
+    "main_numbers": [
+      "01",
+      "22",
+      "23",
+      "36",
+      "39",
+      "41"
+    ],
+    "jackpot_value": 19238027000,
+    "winners": 0,
+    "winners_g3": 19526,
+    "source": "minhchinh.com"
   }
 ]
