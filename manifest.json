@@ -1,0 +1,23 @@
+{
+  "name": "Vietlott Data",
+  "short_name": "Vietlott",
+  "description": "Tra cứu và phân tích dữ liệu Vietlott",
+  "start_url": "/vietlott-data/",
+  "scope": "/vietlott-data/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
