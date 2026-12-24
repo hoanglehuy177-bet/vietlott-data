@@ -97,6 +97,11 @@ select{width:100%;padding:10px;background:var(--surface2);border:1px solid var(-
 .sig-cell-label{color:var(--muted);font-size:.62rem}
 .sig-event{font-size:.7rem;color:var(--mega);margin-top:3px}
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#3b82f6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Vietlott">
+<link rel="apple-touch-icon" href="icon-192.png">
 </head>
 <body>
 
@@ -1575,6 +1580,13 @@ function renderRecent(){
 
 // Boot
 loadData();
+</script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js');
+    });
+  }
 </script>
 </body>
 </html>
