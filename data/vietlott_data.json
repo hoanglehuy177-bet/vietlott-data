@@ -27274,5 +27274,40 @@
     "bonus_number": "34",
     "jackpot2_value": 8483214650,
     "winners_jp2": 0
+  },
+  {
+    "date": "2026-12-30",
+    "vietlott_type": "mega_645",
+    "main_numbers": [
+      "05",
+      "14",
+      "29",
+      "31",
+      "33",
+      "39"
+    ],
+    "jackpot_value": 13507922500,
+    "winners": 0,
+    "winners_g3": 17285,
+    "source": "minhchinh.com"
+  },
+  {
+    "date": "2026-12-31",
+    "vietlott_type": "power_655",
+    "main_numbers": [
+      "09",
+      "12",
+      "23",
+      "32",
+      "51",
+      "54"
+    ],
+    "jackpot_value": 123377362050,
+    "winners": 0,
+    "winners_g3": 36958,
+    "source": "minhchinh.com",
+    "bonus_number": "39",
+    "jackpot2_value": 9670985950,
+    "winners_jp2": 1
   }
 ]
